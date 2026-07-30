@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>音読サポート — サポート</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+    color: #2b2b2b;
+    background: #fffbf2;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.5rem; border-bottom: 2px solid #e2d5bc; padding-bottom: .3rem; }
+  h3 { font-size: 1rem; margin-top: 1.75rem; margin-bottom: .3rem; }
+  .tagline { color: #7a7a7a; margin-top: 0; }
+  dt { font-weight: 700; margin-top: 1.25rem; }
+  dd { margin: .3rem 0 0 0; }
+  ol { padding-left: 1.4rem; }
+  li { margin: .4rem 0; }
+  a { color: #c2610f; }
+  code {
+    background: rgba(0,0,0,.06);
+    padding: .1rem .35rem;
+    border-radius: 4px;
+    font-size: .9em;
+  }
+  hr { border: 0; border-top: 1px solid #e2d5bc; margin: 3rem 0; }
+  footer { margin-top: 3rem; color: #7a7a7a; font-size: .85rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1c1a17; color: #ece7de; }
+    h2 { border-bottom-color: #4a4338; }
+    .tagline, footer { color: #a09a90; }
+    a { color: #ffa95e; }
+    code { background: rgba(255,255,255,.1); }
+    hr { border-top-color: #4a4338; }
+  }
+</style>
+</head>
+<body>
+
+<h1>音読サポート</h1>
+<p class="tagline">iPad で音読の練習をするアプリ。すべて端末内で動きます。</p>
+
+<h2>使いかた</h2>
+<ol>
+  <li>「ぶんしょうを えらぶ」でサンプルを選ぶか、「＋ ついか」で教科書の文章を貼り付けます。</li>
+  <li>本文には自動でふりがなが付きます。</li>
+  <li>漢字の語をタップすると、読みと意味（英訳）が下から出てきます。</li>
+  <li>「▶ おてほん」で読み上げます。読んでいる文が黄色くなり、ページも自動でめくれます。</li>
+  <li>「ふりがな なし」に切り替えると、自分で読めるかどうか試せます。</li>
+</ol>
+
+<h2>よくある質問</h2>
+
+<dl>
+  <dt>ひらがなの語をタップしても何も出ません</dt>
+  <dd>
+    ふりがなが付いている語（漢字を含む語）だけがタップの対象です。ひらがなだけの語は
+    読み方に迷わないため、辞書を引かない仕様にしています。
+  </dd>
+
+  <dt>読み上げの声が機械的です</dt>
+  <dd>
+    iPadOS の標準の声（Compact）が使われています。「設定 → アクセシビリティ →
+    読み上げコンテンツ → 声 → 日本語」から Kyoko などの <strong>Enhanced</strong> または
+    <strong>Premium</strong> をダウンロードすると、格段に自然になります。アプリは
+    自動で一番よい声を選ぶので、ダウンロードするだけで切り替わります。今どの声が
+    使われているかは、アプリの「せってい」→「よみあげの こえ」で確認できます。
+  </dd>
+
+  <dt>ふりがなが間違っていることがあります</dt>
+  <dd>
+    ふりがなは形態素解析で自動生成しているため、同じ漢字で読みが変わる語などで
+    まちがえることがあります。音読の練習では、保護者の方が横で見ていただくのが
+    確実です。
+  </dd>
+
+  <dt>追加した文章はどこに保存されますか</dt>
+  <dd>
+    その iPad の中だけです。外部には送信されません。アプリを削除すると一緒に消えるので、
+    残しておきたい文章は元のテキストを別に保管してください。
+  </dd>
+
+  <dt>文章を消したい</dt>
+  <dd>一覧でカードを長押しすると削除できます。サンプルは削除できません。</dd>
+
+  <dt>インターネットは必要ですか</dt>
+  <dd>
+    必要ありません。ふりがなの生成も辞書引きも、アプリに同梱したデータで端末内だけで
+    動きます。機内モードでもすべての機能が使えます。
+  </dd>
+</dl>
+
+<h2>お問い合わせ</h2>
+<p>
+  ご質問・不具合の報告はこちらまで。
+  <a href="mailto:mizuhiro.suzuki@gmail.com">mizuhiro.suzuki@gmail.com</a>
+</p>
+<p>不具合の場合は、iPad の機種と iPadOS のバージョン、どの文章で起きたかを添えていただけると助かります。</p>
+
+<h2>クレジット</h2>
+<p>
+  このアプリは JMdict/EDICT 辞書ファイルを使用しています。これらのファイルは
+  Electronic Dictionary Research and Development Group の所有物であり、同グループの
+  ライセンスに従って使用しています（<a href="https://www.edrdg.org/edrdg/licence.html">CC BY-SA 4.0</a>）。
+  形態素解析には kuromoji.js（Apache License 2.0）と mecab-ipadic（NAIST）を使用しています。
+  完全なクレジットはアプリ内の「せってい」→「クレジット」に記載しています。
+</p>
+
+<footer>
+  <p><a href="./privacy.html">プライバシーポリシー / Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>
